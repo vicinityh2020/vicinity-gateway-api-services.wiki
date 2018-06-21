@@ -1,4 +1,3 @@
-# Gateway API Services and Distributed Query Client
 
 In this page we present the two main components that implement the interoperability approach of VICINITY, the Gateway API Services and the [Distributed Query Client](https://github.com/vicinityh2020/vicinity-open-gateway-api-distributed-query-client). Following, we aim at providing an overview of how these components work separately, how they interact, and in which developing  stage they are.  
 
